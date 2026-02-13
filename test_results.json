@@ -1,0 +1,50 @@
+[
+  {
+    "prompt": "Explain quantum computing in one sentence.",
+    "provider": "OpenAI",
+    "model": "gpt-4o-mini",
+    "status": "failed",
+    "error": "{\"error\":\"Internal Server Error\",\"message\":\"requestTools is not iterable\"}",
+    "status_code": 500
+  },
+  {
+    "prompt": "What are three benefits of using a unified LLM API?",
+    "provider": "OpenAI",
+    "model": "gpt-4o-mini",
+    "status": "failed",
+    "error": "{\"error\":\"Internal Server Error\",\"message\":\"requestTools is not iterable\"}",
+    "status_code": 500
+  },
+  {
+    "prompt": "Write a haiku about programming.",
+    "provider": "OpenAI",
+    "model": "gpt-4o-mini",
+    "status": "failed",
+    "error": "{\"error\":\"Internal Server Error\",\"message\":\"requestTools is not iterable\"}",
+    "status_code": 500
+  },
+  {
+    "prompt": "Explain quantum computing in one sentence.",
+    "provider": "Anthropic",
+    "model": "claude-3-5-sonnet-20241022",
+    "status": "failed",
+    "error": "{\"error\":\"Internal Server Error\",\"message\":\"Cannot read properties of undefined (reading 'split')\"}",
+    "status_code": 500
+  },
+  {
+    "prompt": "What are three benefits of using a unified LLM API?",
+    "provider": "Anthropic",
+    "model": "claude-3-5-sonnet-20241022",
+    "status": "failed",
+    "error": "{\"error\":\"Internal Server Error\",\"message\":\"Cannot read properties of undefined (reading 'split')\"}",
+    "status_code": 500
+  },
+  {
+    "prompt": "Write a haiku about programming.",
+    "provider": "Anthropic",
+    "model": "claude-3-5-sonnet-20241022",
+    "status": "failed",
+    "error": "{\"error\":\"Internal Server Error\",\"message\":\"Cannot read properties of undefined (reading 'split')\"}",
+    "status_code": 500
+  }
+]
